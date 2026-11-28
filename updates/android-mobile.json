@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 6,
-  "versionName": "1.1.4",
+  "versionCode": 7,
+  "versionName": "1.1.5",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.4/TEVEO-Movil-v1.1.4.apk",
-  "sha256": "1d1d2ba04e4a1eeb5b09640eb3bd32babb709ee7ed3342dadbe1699aee0ea3e3",
-  "sizeBytes": 11304838,
-  "releaseNotes": "Al conectar tu lista M3U, TEVEO vuelve a intentarlo si el servidor no responde a la conexión inicial. Si falla tras una redirección, el aviso identifica el servidor de destino."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.5/TEVEO-Movil-v1.1.5.apk",
+  "sha256": "b7f0627fbaf42a8f637a22c78135b3cc72e6a16a3dc86cc71015effe5347d252",
+  "sizeBytes": 11304853,
+  "releaseNotes": "Ventana flotante automática en teléfonos compatibles: al ir a Inicio durante la reproducción, la película, serie o canal continúa con su audio y los subtítulos seleccionados. Cerrar sale del reproductor."
 }
