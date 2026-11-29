@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 10,
-  "versionName": "1.1.8",
+  "versionCode": 11,
+  "versionName": "1.1.9",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.8/TEVEO-Movil-v1.1.8.apk",
-  "sha256": "2d76a6595c0a05d9032b77eec49cebd8592eb9f6de46903b48abe41dab8f0071",
-  "sizeBytes": 11321251,
-  "releaseNotes": "Inicio incluye el Top 10 semanal de TMDB. Muestra las películas de tu catálogo con su puesto junto a la portada."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.9/TEVEO-Movil-v1.1.9.apk",
+  "sha256": "878141090256ea1c942e0d21af29fec6bc7030096834f5c239187ce2ec3e245a",
+  "sizeBytes": 11321239,
+  "releaseNotes": "Si se corta la conexión durante la descarga del catálogo, TEVEO vuelve a intentarlo una vez y muestra un aviso en español si el corte persiste."
 }
