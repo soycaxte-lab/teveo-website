@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 225,
-  "versionName": "0.20.20",
+  "versionCode": 226,
+  "versionName": "0.20.21",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.20/TEVEO-v0.20.20.apk",
-  "sha256": "cdfa6b5aa9f1466bad3a8839c07d7cc5c879dd02819afe4f6005d8ddcb843d2c",
-  "sizeBytes": 18322651,
-  "releaseNotes": "Inicio muestra Nuevos estrenos y Más películas para descubrir también con listas que organizan las películas en otras categorías. Mejoramos la clasificación de películas y episodios con enlaces genéricos. Después de instalar, actualiza el catálogo desde Ajustes para volver a clasificar tu lista."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.21/TEVEO-v0.20.21.apk",
+  "sha256": "9bf1000bc0f41e1ddfb060aead28228529a1bba5af5a88e8c899acc4fa591b56",
+  "sizeBytes": 18322648,
+  "releaseNotes": "Mejora la lectura de categorías de listas M3U con banderas, emojis y nombres de países. Después de instalar, actualiza el catálogo para aplicar la clasificación de películas, series y canales."
 }
