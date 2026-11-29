@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 227,
-  "versionName": "0.20.22",
+  "versionCode": 228,
+  "versionName": "0.20.23",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.22/TEVEO-v0.20.22.apk",
-  "sha256": "3029b89af98e1d6938ecdd468a445997b06553ee98a4651711a1cb89259aef5a",
-  "sizeBytes": 18322649,
-  "releaseNotes": "Se ocultan los emojis en los textos de Android TV, incluso en catálogos ya importados. Los perfiles muestran etiquetas y se amplía la búsqueda de sinopsis en español en TMDB."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.23/TEVEO-v0.20.23.apk",
+  "sha256": "c7dc37e3624c99efc8571c7ac25717c9f5d94bb37dbb3d7ad92fd03361bb2301",
+  "sizeBytes": 18322648,
+  "releaseNotes": "Destacados de 2026 con portada comprobada y selección aleatoria. En TV en vivo, Colombia aparece segunda y los canales brasileños se reúnen en Brasil. Audio / CC muestra las pistas disponibles y señala las incompatibles."
 }
