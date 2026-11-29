@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 9,
-  "versionName": "1.1.7",
+  "versionCode": 10,
+  "versionName": "1.1.8",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.7/TEVEO-Movil-v1.1.7.apk",
-  "sha256": "c3c329f211c9e57048eb3b96671fa9091a1adbed29fa53cb49ff134fc482b8bb",
-  "sizeBytes": 11321244,
-  "releaseNotes": "TV en vivo agrupa BRAS dentro de Brasil. Orden de acceso: Todos, Favoritos, México, Colombia, Argentina, Ecuador y USA. Se oculta la etiqueta (TV) en los nombres."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.8/TEVEO-Movil-v1.1.8.apk",
+  "sha256": "2d76a6595c0a05d9032b77eec49cebd8592eb9f6de46903b48abe41dab8f0071",
+  "sizeBytes": 11321251,
+  "releaseNotes": "Inicio incluye el Top 10 semanal de TMDB. Muestra las películas de tu catálogo con su puesto junto a la portada."
 }
