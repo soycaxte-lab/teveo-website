@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 223,
-  "versionName": "0.20.18",
+  "versionCode": 224,
+  "versionName": "0.20.19",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.18/TEVEO-v0.20.18.apk",
-  "sha256": "88bc5b7aeab964abc42776506651cee14e89589f8cea95cb733dda939fbbac5d",
-  "sizeBytes": 18306273,
-  "releaseNotes": "Android TV muestra el permiso HTTP al recibir la lista de TEVEO Admin. Al aceptarlo, vuelve a consultar la lista automáticamente. Si falta autorización en el panel, el televisor indica dónde resolverlo. También aclara cómo recuperar el vínculo conservando el ID."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.19/TEVEO-v0.20.19.apk",
+  "sha256": "71c84086fc10dbafc955360849dbccff97bfb970796a7717949adf3b955e7f60",
+  "sizeBytes": 18306267,
+  "releaseNotes": "Mejoramos la clasificación de películas y series al importar listas con categorías en español y rutas Xtream. Al fallar la reproducción se muestra el código HTTP disponible. Corregimos el indicador EN VIVO al abrir películas y episodios. Actualiza el catálogo para aplicar la nueva clasificación a tu lista guardada."
 }
