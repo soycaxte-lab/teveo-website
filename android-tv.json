@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 226,
-  "versionName": "0.20.21",
+  "versionCode": 227,
+  "versionName": "0.20.22",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.21/TEVEO-v0.20.21.apk",
-  "sha256": "9bf1000bc0f41e1ddfb060aead28228529a1bba5af5a88e8c899acc4fa591b56",
-  "sizeBytes": 18322648,
-  "releaseNotes": "Mejora la lectura de categorías de listas M3U con banderas, emojis y nombres de países. Después de instalar, actualiza el catálogo para aplicar la clasificación de películas, series y canales."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.22/TEVEO-v0.20.22.apk",
+  "sha256": "3029b89af98e1d6938ecdd468a445997b06553ee98a4651711a1cb89259aef5a",
+  "sizeBytes": 18322649,
+  "releaseNotes": "Se ocultan los emojis en los textos de Android TV, incluso en catálogos ya importados. Los perfiles muestran etiquetas y se amplía la búsqueda de sinopsis en español en TMDB."
 }
