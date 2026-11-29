@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 8,
-  "versionName": "1.1.6",
+  "versionCode": 9,
+  "versionName": "1.1.7",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.6/TEVEO-Movil-v1.1.6.apk",
-  "sha256": "68e83101ba6f366979cbf90cba5c106149a4c1b232046436a2886736fba85e41",
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.7/TEVEO-Movil-v1.1.7.apk",
+  "sha256": "c3c329f211c9e57048eb3b96671fa9091a1adbed29fa53cb49ff134fc482b8bb",
   "sizeBytes": 11321244,
-  "releaseNotes": "Destacados de 2026 con portada, canales de Brasil agrupados, Colombia en segundo lugar y menú de audio con el número de pistas y la compatibilidad del dispositivo. Mejoras en etiquetas y sinopsis."
+  "releaseNotes": "TV en vivo agrupa BRAS dentro de Brasil. Orden de acceso: Todos, Favoritos, México, Colombia, Argentina, Ecuador y USA. Se oculta la etiqueta (TV) en los nombres."
 }
