@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 7,
-  "versionName": "1.1.5",
+  "versionCode": 8,
+  "versionName": "1.1.6",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.5/TEVEO-Movil-v1.1.5.apk",
-  "sha256": "b7f0627fbaf42a8f637a22c78135b3cc72e6a16a3dc86cc71015effe5347d252",
-  "sizeBytes": 11304853,
-  "releaseNotes": "Ventana flotante automática en teléfonos compatibles: al ir a Inicio durante la reproducción, la película, serie o canal continúa con su audio y los subtítulos seleccionados. Cerrar sale del reproductor."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.6/TEVEO-Movil-v1.1.6.apk",
+  "sha256": "68e83101ba6f366979cbf90cba5c106149a4c1b232046436a2886736fba85e41",
+  "sizeBytes": 11321244,
+  "releaseNotes": "Destacados de 2026 con portada, canales de Brasil agrupados, Colombia en segundo lugar y menú de audio con el número de pistas y la compatibilidad del dispositivo. Mejoras en etiquetas y sinopsis."
 }
