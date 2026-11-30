@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 11,
-  "versionName": "1.1.9",
+  "versionCode": 12,
+  "versionName": "1.1.10",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.9/TEVEO-Movil-v1.1.9.apk",
-  "sha256": "878141090256ea1c942e0d21af29fec6bc7030096834f5c239187ce2ec3e245a",
-  "sizeBytes": 11321239,
-  "releaseNotes": "Si se corta la conexión durante la descarga del catálogo, TEVEO vuelve a intentarlo una vez y muestra un aviso en español si el corte persiste."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.10/TEVEO-Movil-v1.1.10.apk",
+  "sha256": "e15e7a0f6795ca6c0f2b326297fb48af7e975add18c5480927efd2655e1c0eec",
+  "sizeBytes": 11337637,
+  "releaseNotes": "Portadas de películas con identificación en español y selección manual. General primero en Películas, Todas en Series con prioridad para 2026, Top 10 consecutivo y búsqueda de canales y banderas en TV en vivo."
 }
