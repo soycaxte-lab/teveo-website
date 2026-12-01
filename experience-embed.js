@@ -1,0 +1,1 @@
+(()=>{const frame=document.getElementById('teveo-interactive-demo');window.addEventListener('message',event=>{if(!frame||event.source!==frame.contentWindow||event.origin!==location.origin||event.data?.type!=='teveo-demo-height')return;const height=Number(event.data.height);if(Number.isFinite(height)&&height>200&&height<3000)frame.style.height=Math.ceil(height)+'px';});})();
