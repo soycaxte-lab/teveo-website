@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 231,
-  "versionName": "0.20.26",
+  "versionCode": 232,
+  "versionName": "0.20.27",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.26/TEVEO-v0.20.26.apk",
-  "sha256": "b824962e24d3985c4c17341fe714a6d1ed7b7a050b0625b885980185a3560f58",
-  "sizeBytes": 18339042,
-  "releaseNotes": "Nuevo Inicio para Android TV con navegación superior, destacado a todo el ancho y pósters verticales en Continuar viendo. El Top 10 semanal muestra las tendencias disponibles en tu catálogo con numeración consecutiva y sin duplicados."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.27/TEVEO-v0.20.27.apk",
+  "sha256": "a3dd63dbca34731b07f63c0eb457480a2362aab5229c9081316f6b0d4bc74bba",
+  "sizeBytes": 18322654,
+  "releaseNotes": "El menú lateral vuelve al Inicio. El destacado es más alto y su imagen se funde con el fondo de Continuar viendo. Redujimos el espacio bajo los botones y el Top 10 semanal queda más abajo."
 }
