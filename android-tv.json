@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 232,
-  "versionName": "0.20.27",
+  "versionCode": 233,
+  "versionName": "0.20.28",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.27/TEVEO-v0.20.27.apk",
-  "sha256": "a3dd63dbca34731b07f63c0eb457480a2362aab5229c9081316f6b0d4bc74bba",
-  "sizeBytes": 18322654,
-  "releaseNotes": "El menú lateral vuelve al Inicio. El destacado es más alto y su imagen se funde con el fondo de Continuar viendo. Redujimos el espacio bajo los botones y el Top 10 semanal queda más abajo."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.28/TEVEO-v0.20.28.apk",
+  "sha256": "a526139191d99558b39ae2b6d4c51d060e118e6fbedbcd5d94e3d28ff593e280",
+  "sizeBytes": 18322642,
+  "releaseNotes": "Las recomendaciones de cada perfil excluyen las películas que ya aparecen en Nuevos estrenos. Al subir desde Continuar viendo, el destacado vuelve a mostrarse completo."
 }
