@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 233,
-  "versionName": "0.20.28",
+  "versionCode": 234,
+  "versionName": "0.20.29",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.28/TEVEO-v0.20.28.apk",
-  "sha256": "a526139191d99558b39ae2b6d4c51d060e118e6fbedbcd5d94e3d28ff593e280",
-  "sizeBytes": 18322642,
-  "releaseNotes": "Las recomendaciones de cada perfil excluyen las películas que ya aparecen en Nuevos estrenos. Al subir desde Continuar viendo, el destacado vuelve a mostrarse completo."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.29/TEVEO-v0.20.29.apk",
+  "sha256": "c9308a4569d170bbb31c15dcfda88570dc01805d8b324fe4d9335a959d3ea839",
+  "sizeBytes": 18339026,
+  "releaseNotes": "Inicio navideño con nieve suave, ramas y luces durante diciembre de 2026. Se puede desactivar en Ajustes > Inicio."
 }
