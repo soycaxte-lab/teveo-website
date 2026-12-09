@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 234,
-  "versionName": "0.20.29",
+  "versionCode": 235,
+  "versionName": "0.20.30",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.29/TEVEO-v0.20.29.apk",
-  "sha256": "c9308a4569d170bbb31c15dcfda88570dc01805d8b324fe4d9335a959d3ea839",
-  "sizeBytes": 18339026,
-  "releaseNotes": "Inicio navideño con nieve suave, ramas y luces durante diciembre de 2026. Se puede desactivar en Ajustes > Inicio."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.30/TEVEO-v0.20.30.apk",
+  "sha256": "13c53e82a4c21cc4b65455a86b479943ca2a3834f7e686a789ef791084b0d102",
+  "sizeBytes": 18339037,
+  "releaseNotes": "Gorrito rojo en la V de TEVEO, luces más grandes en Inicio y nieve en Películas y Series. Puedes desactivar el tema en Ajustes."
 }
