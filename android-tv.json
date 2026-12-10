@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 235,
-  "versionName": "0.20.30",
+  "versionCode": 236,
+  "versionName": "0.20.31",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.30/TEVEO-v0.20.30.apk",
-  "sha256": "13c53e82a4c21cc4b65455a86b479943ca2a3834f7e686a789ef791084b0d102",
-  "sizeBytes": 18339037,
-  "releaseNotes": "Gorrito rojo en la V de TEVEO, luces más grandes en Inicio y nieve en Películas y Series. Puedes desactivar el tema en Ajustes."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.31/TEVEO-v0.20.31.apk",
+  "sha256": "530176e5f406d10cad662cbc6474e41b92f9a850863b4b5ca2dd3e2c96c98932",
+  "sizeBytes": 18371946,
+  "releaseNotes": "Selector de idioma en Ajustes: Automático, Español y English. Interfaz y fichas TMDB en el idioma elegido."
 }
