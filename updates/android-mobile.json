@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 14,
-  "versionName": "1.1.12",
+  "versionCode": 15,
+  "versionName": "1.1.13",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.12/TEVEO-Movil-v1.1.12.apk",
-  "sha256": "77b6a6987ea85e169622f6e84d607b11a386605dfb86b47e3c38572223805c8e",
-  "sizeBytes": 11354024,
-  "releaseNotes": "Gorrito rojo en la V de TEVEO, luces más grandes en Inicio y nieve en Películas y Series. Puedes desactivar el tema en Ajustes."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.13/TEVEO-Movil-v1.1.13.apk",
+  "sha256": "5930ee508c7fdfb279b247ac656bc443d1a2d32ba2a1762d7e6f695f94a0edfe",
+  "sizeBytes": 11386778,
+  "releaseNotes": "Selector de idioma en Ajustes: Automático, Español y English. Interfaz y fichas TMDB en el idioma elegido."
 }

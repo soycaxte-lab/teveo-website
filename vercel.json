@@ -71,12 +71,12 @@
     },
     {
       "source": "/movil",
-      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.12/TEVEO-Movil-v1.1.12.apk",
+      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.13/TEVEO-Movil-v1.1.13.apk",
       "permanent": false
     },
     {
       "source": "/movil/",
-      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.12/TEVEO-Movil-v1.1.12.apk",
+      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.13/TEVEO-Movil-v1.1.13.apk",
       "permanent": false
     }
   ],
