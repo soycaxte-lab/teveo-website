@@ -26,7 +26,7 @@
     title.textContent=item.title;kind.textContent=item.kind==='movie'?'Película':'Serie';caption.append(title,kind);card.append(img,caption);fragment.append(card);
    });
    grid.replaceChildren(fragment);filter();
-   const note=root.querySelector('.cinema-note');if(note)note.textContent=`Novedades del catálogo · 5 películas y 5 series. Selección actualizada el ${new Date(feed.updatedAt).toLocaleDateString('es')}. Portadas: TMDB.`;
+   const note=root.querySelector('.cinema-note');if(note)note.textContent=`Novedades del catálogo · 5 películas y 5 series. Selección actualizada el ${new Date(feed.updatedAt).toLocaleDateString(document.documentElement.lang === 'en' ? 'en-GB' : 'es')}. Portadas: TMDB.`;
   }catch{/* Keep the published selection when the feed or images are unavailable. */}
  }
  update();

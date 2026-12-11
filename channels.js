@@ -6,7 +6,7 @@
  const cache = new Map();
  let data = null, selected = 'México', limit = 100, opener = null, generation = 0;
  const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
- function render(){if(!data)return;const group=data.countries.find(g=>g.country===country.value);const channels=(group?.channels||[]).filter(name=>normalize(name).includes(normalize(search.value.trim())));list.replaceChildren();for(const name of channels.slice(0,limit)){const li=document.createElement('li');li.textContent=name;list.append(li);}count.textContent=`${country.value}: ${channels.length} entradas${search.value.trim()?' encontradas':''} · Mostrando ${Math.min(limit,channels.length)}`;if(!channels.length){const li=document.createElement('li');li.textContent='No hay canales que coincidan con la búsqueda.';list.append(li);}more.hidden=channels.length<=limit;}
+ function render(){if(!data)return;const group=data.countries.find(g=>g.country===country.value);const channels=(group?.channels||[]).filter(name=>normalize(name).includes(normalize(search.value.trim())));list.replaceChildren();for(const name of channels.slice(0,limit)){const li=document.createElement('li');li.dataset.noTranslate="";li.textContent=name;list.append(li);}count.textContent=`${country.value}: ${channels.length} entradas${search.value.trim()?' encontradas':''} · Mostrando ${Math.min(limit,channels.length)}`;if(!channels.length){const li=document.createElement('li');li.textContent='No hay canales que coincidan con la búsqueda.';list.append(li);}more.hidden=channels.length<=limit;}
  async function load() {
    const request = ++generation;
    const lang = language.value;
