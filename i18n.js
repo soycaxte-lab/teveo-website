@@ -1,6 +1,46 @@
 /* TEVEO website translations. Catalog titles and channel names remain unchanged. */
 (()=>{
 const en={
+  "TV EN VIVO · PELÍCULAS · SERIES": "LIVE TV · MOVIES · SERIES",
+  "Organiza tus canales, películas y series en una sola app. Elige dónde verlos.": "Organize your channels, movies and series in one app. Choose where to watch.",
+  "Descargar TEVEO": "Download TEVEO",
+  "Probar la demo": "Try the demo",
+  "Conecta tu propio servicio. TEVEO no incluye contenido.": "Connect your own service. TEVEO does not include content.",
+  "Descargas por dispositivo": "Downloads by device",
+  "TV EN VIVO": "LIVE TV",
+  "Explora canales": "Explore channels",
+  "por país.": "by country.",
+  "Más de 9.000 señales en la lista en inglés. Busca un canal o explora las dos listas.": "Over 9,000 feeds in the English list. Search for a channel or browse both lists.",
+  "PELÍCULAS Y SERIES": "MOVIES AND SERIES",
+  "Historias": "Stories",
+  "para elegir.": "to choose from.",
+  "Selección de ejemplo del catálogo guardado · 5 películas y 5 series.": "Sample from the saved catalog · 5 movies and 5 series.",
+  "Elige cuánto tiempo.": "Choose your term.",
+  "Pregunta por WhatsApp para confirmar el precio, la disponibilidad y las condiciones.": "Message us on WhatsApp to confirm pricing, availability and terms.",
+  "PLANES": "PLANS",
+  "Para conocer TEVEO.": "Get to know TEVEO.",
+  "Para disfrutar medio año.": "Enjoy six months.",
+  "Para todo el año.": "For the whole year.",
+  "Selecciona el plan que te interesa y consúltanos por WhatsApp. Te confirmaremos qué incluye, el precio y las condiciones antes de contratar.": "Choose a plan and ask us on WhatsApp. We’ll confirm what’s included, pricing and terms before you subscribe.",
+  "Elige tu pantalla.": "Choose your screen.",
+  "Información comercial sujeta a confirmación": "Commercial information subject to confirmation",
+  "Descarga": "Download",
+  "Elige un dispositivo para ver su descarga y la guía de instalación.": "Choose your device to see its download and setup guide.",
+  "¿Dónde vas a usar TEVEO?": "Where will you use TEVEO?",
+  "Prueba": "Try",
+  "DEMO INTERACTIVA": "INTERACTIVE DEMO",
+  "Explora las portadas, cambia de canal o busca un título.": "Browse posters, switch channels or search for a title.",
+  "Demo sin reproducción. No necesitas una cuenta.": "Demo only. No playback or account required.",
+  "Perú": "Peru",
+  "Brasil": "Brazil",
+  "República Dominicana": "Dominican Republic",
+  "Panamá": "Panama",
+  "Canadá": "Canada",
+  "Italia": "Italy",
+  "Otros": "Other",
+  "Francia": "France",
+  "Alemania": "Germany"
+,
   "Descarga TEVEO para iPhone, iPad, Android TV, Google TV y Windows. Elige tu dispositivo y empieza.": "Download TEVEO for iPhone, iPad, Android TV, Google TV and Windows. Choose your device and get started.",
   "Descargar TEVEO · Tu próxima pantalla": "Download TEVEO · Your next screen",
   "TEVEO, inicio": "TEVEO, home",
@@ -314,7 +354,7 @@ const browserLanguage=(navigator.languages?.[0]||navigator.language||'es').toLow
 const language=['es','en'].includes(preference)?preference:browserLanguage.startsWith('es')?'es':'en';
 document.documentElement.lang=language;
 function translate(value){
- const s=value.trim();let result=en[s];
+ const s=value.trim();let result=Object.hasOwn(en,s)?en[s]:undefined;
  if(result===undefined){
   let m;
   if((m=s.match(/^Portada de (.+)$/)))result='Poster for '+m[1];
@@ -369,8 +409,10 @@ if(window.top===window){
  for(const [value,text] of [['auto',language==='en'?'Auto':'Automático'],['es','Español'],['en','English']])select.add(new Option(text,value));
  select.value=['es','en'].includes(preference)?preference:'auto';
  select.onchange=()=>{try{if(select.value==='auto')localStorage.removeItem(key);else localStorage.setItem(key,select.value)}catch{}location.reload()};
- label.append(select);host.append(label);
- const style=document.createElement('style');style.textContent='.teveo-language{display:inline-flex;flex-shrink:0;margin-left:12px}.teveo-language select{font:inherit;font-size:12px;color:#f5f2ff;background:#171322;border:1px solid #bda4ed65;border-radius:9px;padding:9px 8px;max-width:112px;cursor:pointer}.teveo-language select:focus-visible{outline:2px solid #bda4ed;outline-offset:3px}@media(max-width:700px){.teveo-language{margin-left:5px}.teveo-language select{max-width:90px;padding:8px 4px;font-size:11px}.topbar{gap:8px}.topbar>.pill{display:none}}';document.head.append(style);
+ const badge=document.createElement('span');
+ badge.textContent=language.toUpperCase();
+ label.append(badge,select);host.append(label);
+ const style=document.createElement('style');style.textContent='.teveo-language{display:inline-flex;flex-shrink:0;margin-left:12px}.teveo-language select{font:inherit;font-size:12px;color:#f5f2ff;background:#171322;border:1px solid #bda4ed65;border-radius:9px;padding:9px 8px;max-width:112px;cursor:pointer}.teveo-language select:focus-visible{outline:2px solid #bda4ed;outline-offset:3px}@media(max-width:700px){.teveo-language{margin-left:5px}.teveo-language select{max-width:90px;padding:8px 4px;font-size:11px}.topbar{gap:8px}.topbar>.pill{display:none}}';style.textContent+='.teveo-language{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:58px;min-height:40px;font:600 13px system-ui;color:#ece5ff}.teveo-language span:after{content:"⌄";margin-left:6px;color:#c3a5ff}.teveo-language:focus-within{outline:2px solid #bda4ed;border-radius:9px}header .teveo-language select{position:absolute;inset:0;width:100%!important;height:100%;opacity:0;font-size:16px!important;max-width:none}';document.head.append(style);
  }
  window.addEventListener('storage',e=>{if(e.key===key)location.reload()});
 }
