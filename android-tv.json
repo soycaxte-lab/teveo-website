@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 237,
-  "versionName": "0.20.32",
+  "versionCode": 238,
+  "versionName": "0.20.33",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.32/TEVEO-v0.20.32.apk",
-  "sha256": "cb9ff336c586db255e3e53f0b05e2c18064a1b9027034ea27f9d3415c7d781b0",
-  "sizeBytes": 4930700,
-  "releaseNotes": "TEVEO para Android TV pesa un 73 % menos y conserva el diseño actual. La guía de TV en vivo muestra el programa actual y el siguiente incluso en listas grandes. Al cargar más canales, la app consulta solo la página nueva. También optimizamos el Top 10, la agenda deportiva y los subtítulos al adelantar o retroceder."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.33/TEVEO-v0.20.33.apk",
+  "sha256": "255b4232ea505f25d7df6badc79e0e0217902b6aef1014f35d41f701083add88",
+  "sizeBytes": 4947084,
+  "releaseNotes": "Nuevo Inicio para Android TV con un destacado grande, título y controles centrados y el menú lateral de siempre. Usa las flechas del mando para cambiar entre Continuar viendo, Top 10 de la semana, Estrenos y Para ti. El Top 10 conserva la numeración de las tendencias disponibles en tu catálogo. Baja para explorar las demás secciones.\n\nNew Android TV home screen with a larger spotlight, centered controls and the familiar sidebar. Use the arrow keys to switch between Continue watching, This week's Top 10, New releases and For you. The Top 10 ranks trending titles available in your catalog. Scroll down to explore more."
 }
