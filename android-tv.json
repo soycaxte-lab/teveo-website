@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 236,
-  "versionName": "0.20.31",
+  "versionCode": 237,
+  "versionName": "0.20.32",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.31/TEVEO-v0.20.31.apk",
-  "sha256": "530176e5f406d10cad662cbc6474e41b92f9a850863b4b5ca2dd3e2c96c98932",
-  "sizeBytes": 18371946,
-  "releaseNotes": "Selector de idioma en Ajustes: Automático, Español y English. Interfaz y fichas TMDB en el idioma elegido."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.32/TEVEO-v0.20.32.apk",
+  "sha256": "cb9ff336c586db255e3e53f0b05e2c18064a1b9027034ea27f9d3415c7d781b0",
+  "sizeBytes": 4930700,
+  "releaseNotes": "TEVEO para Android TV pesa un 73 % menos y conserva el diseño actual. La guía de TV en vivo muestra el programa actual y el siguiente incluso en listas grandes. Al cargar más canales, la app consulta solo la página nueva. También optimizamos el Top 10, la agenda deportiva y los subtítulos al adelantar o retroceder."
 }
