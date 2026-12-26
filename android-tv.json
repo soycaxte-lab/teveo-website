@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 239,
-  "versionName": "0.20.34",
+  "versionCode": 240,
+  "versionName": "0.20.35",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.34/TEVEO-v0.20.34.apk",
-  "sha256": "712d6d9a04887680e45f71c5b46f7cccfab6e7515c1dc7b803435e50c60209df",
-  "sizeBytes": 4947075,
-  "releaseNotes": "El Top 10 de la semana vuelve a aparecer debajo de Continuar viendo, con números grandes junto a los pósters verticales. Desde una tarjeta de Continuar viendo, pulsa la flecha hacia abajo para recorrer el Top 10 sin cambiar de pestaña. Se mantienen el destacado grande y el menú lateral.\n\nThis week's Top 10 is back below Continue watching, with large numbers next to each poster. Press Down on a Continue watching card to browse the rankings without switching tabs. The large featured title and sidebar are unchanged."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.35/TEVEO-v0.20.35.apk",
+  "sha256": "ce0a2c90c8dfa86ba89122c17e97e89854188d398ddf99cbfc234c055fbeba31",
+  "sizeBytes": 4963461,
+  "releaseNotes": "Mejoras en Continuar viendo para películas y series. Al salir se cierra la descarga anterior y se guarda el avance. Si el servidor tarda en responder, TEVEO vuelve a intentarlo desde el mismo punto. Inicio hace menos consultas durante la reproducción.\n\nImproved Continue watching for movies and series. Leaving playback closes the previous download and saves your progress. If the server times out, TEVEO retries from the same position. Home runs fewer queries during playback."
 }
