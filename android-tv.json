@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 240,
-  "versionName": "0.20.35",
+  "versionCode": 241,
+  "versionName": "0.20.36",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.35/TEVEO-v0.20.35.apk",
-  "sha256": "ce0a2c90c8dfa86ba89122c17e97e89854188d398ddf99cbfc234c055fbeba31",
-  "sizeBytes": 4963461,
-  "releaseNotes": "Mejoras en Continuar viendo para películas y series. Al salir se cierra la descarga anterior y se guarda el avance. Si el servidor tarda en responder, TEVEO vuelve a intentarlo desde el mismo punto. Inicio hace menos consultas durante la reproducción.\n\nImproved Continue watching for movies and series. Leaving playback closes the previous download and saves your progress. If the server times out, TEVEO retries from the same position. Home runs fewer queries during playback."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.36/TEVEO-v0.20.36.apk",
+  "sha256": "5bf09cc2a6651302bd31a72bef1bb14d5d81a3f79144eb4ab8887110aa6cba38",
+  "sizeBytes": 4966244,
+  "releaseNotes": "Nuevo reproductor de películas y series. Durante la carga verás la imagen del título si está disponible y al pausar se mantiene la escena. Pulsa arriba para ir a la barra de progreso y OK para confirmar. Añadimos silencio, velocidad y ajuste de imagen.\n\nNew movie and series player. See the title artwork while loading when available and the current frame when paused. Press Up to seek and OK to confirm. Includes mute, playback speed and picture fit controls."
 }
