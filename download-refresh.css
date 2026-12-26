@@ -1,3 +1,56 @@
 .wrap{max-width:1260px}header{gap:22px;height:80px}.site-brand{margin-right:auto}.intro{padding:48px 0 20px}.intro h1{margin:12px 0}.intro p{margin:0}.device-picker{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px}.device-picker h2{margin:0 0 8px;font-size:21px}.device-picker p{margin:0;max-width:440px}.device-options{margin:0;gap:6px}.device-options button{padding:10px 13px}.platforms{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.platforms .card{display:flex;flex-direction:column;scroll-margin-top:20px;border-radius:19px}.platforms .art{height:210px;min-height:0}.apple-art img{width:43%}.apple-art img:first-child{left:8%}.apple-art img:last-child{left:51%;top:48px}.windows-art,.tv-art{padding:18px}.windows-art a{padding:0}.content{padding:22px;display:flex;flex-direction:column;align-items:start;flex:1}.content h2{font-size:24px}.content p{margin:4px 0 12px}.content .button{width:100%;margin-top:12px;padding:12px 7px;font-size:13px}.guide-link{margin:12px 0}.content .meta,.content .status{min-height:0}.install{margin-top:32px;scroll-margin-top:15px}.card.is-selected{background:linear-gradient(155deg,#2d2043,#11101c)}.back{color:#e0d9ed}.wrap header .teveo-language{margin:0}.wrap header .teveo-language select,.topbar .teveo-language select{width:62px}
 @media(max-width:1100px){.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.device-picker{display:block}.device-picker p{max-width:none}.device-options{margin-top:16px}.windows-art img,.tv-art img{width:auto;max-width:100%;max-height:174px;margin:auto}.apple-art img{max-width:140px}.apple-art img:first-child{left:calc(50% - 130px)}.apple-art img:last-child{left:50%}}
 @media(max-width:740px){.device-options{grid-template-columns:1fr 1fr}.device-options button{text-align:center;font-size:12px;line-height:1.3;padding:10px 5px;border-radius:12px;min-height:44px}.device-picker{padding:18px}.intro{padding:30px 0 20px}.intro p{font-size:14px}.site-brand{font-size:20px;gap:7px}.site-brand .pulse{width:22px;gap:4px}.site-brand .pulse i{height:4px}header{gap:8px;height:68px}.back{font-size:12px}.device-picker p{font-size:13px}.platforms{grid-template-columns:1fr}.platforms .art{height:220px}.content .button{font-size:15px}.guide-link{font-size:14px}.content h2{font-size:26px}.content{padding:22px}.content p{margin-bottom:6px}.card:not(.is-selected) .art{height:165px}.card:not(.is-selected) .art img{max-height:130px;object-fit:contain}.card:not(.is-selected) .apple-art img{max-height:none}.card:not(.is-selected) .windows-art a{max-width:240px}}
+
+body{background:radial-gradient(ellipse 80% 680px at 70% 0,#35205d66,transparent),#08080e;font-family:system-ui,sans-serif}
+.wrap{max-width:1190px}
+.intro{text-align:center;padding:44px 0 28px}
+.intro h1{font-size:clamp(40px,5vw,65px);letter-spacing:-.045em;line-height:1.12;margin:12px auto}
+.intro p{margin:0 auto;color:#c0bbd2;font-size:16px}
+.device-picker{display:flex;justify-content:center;margin:0 0 32px;padding:0;background:none;border:none}
+.device-picker>div:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.device-options{justify-content:center;padding:5px;border:1px solid #ffffff20;border-radius:40px;background:#13121e;margin:0;gap:4px}
+.device-options button{border:none;background:transparent;padding:13px 20px;font-size:14px}
+.device-options button:hover{background:#ffffff13}
+.platforms.single{display:block}
+.platforms.single .card.is-selected{display:grid;grid-template-columns:48% 52%;align-items:stretch;box-shadow:0 20px 55px #0002;background:linear-gradient(115deg,#191628,#0e0e18);border:1px solid #ffffff24;border-radius:26px}
+.single .card .content{padding:clamp(26px,3.5vw,56px);grid-area:1 / 1}
+.single .card .content h2{font-size:clamp(30px,3vw,45px);margin:12px 0}
+.single .card .content>p:not(.meta,.status){font-size:16px;color:#c1bcd0}
+.single .card .art{grid-area:1 / 2;min-height:405px;height:auto;border:0;background:radial-gradient(ellipse at 60% 55%,#45267780,transparent 75%);align-self:stretch;display:grid;place-items:center;padding:30px}
+.single .art a{display:flex;max-width:100%;justify-content:center;align-items:center}
+.single .art.windows-art img,.single .art.tv-art img{width:100%;height:auto;max-height:none;object-fit:contain;box-shadow:0 18px 55px #0009}
+.single .art.phone-art a{height:348px;transform:rotate(5deg)}
+.single .art.phone-art img{height:100%;width:auto}
+.single .art.apple-art img{width:40%;max-width:196px}
+.single .art.apple-art img:first-child{left:12%;top:10%}.single .art.apple-art img:last-child{left:49%;top:20%}
+.button{border-radius:32px}.single .content .button{width:fit-content;padding:14px 26px;font-size:15px;margin:14px 0 5px;background:#c4a7ff}
+.guide-link{font-size:14px}
+.install{padding:40px;border-radius:24px;background:#11101b}
+.install h2{font-size:32px}.install .guide-label{margin-top:10px}
+.support{margin:10px 0 30px}
+@media(max-width:960px){
+ .device-picker{display:block;text-align:center}.device-options{display:flex;flex-wrap:wrap;background:none;border:0;border-radius:0;padding:0;gap:7px}
+ .device-options button{padding:10px 13px;border:1px solid #ffffff22;border-radius:28px;font-size:13px}
+ .single .card .art{padding:22px}.single .card .content{padding:28px}
+ .single .art.apple-art img:first-child{top:20%}.single .art.apple-art img:last-child{top:29%}
+}
+@media(max-width:740px){
+ .intro{padding:30px 0 22px}.intro h1{font-size:clamp(32px,9vw,43px)}.intro p{font-size:14px}
+ .device-picker{margin-bottom:22px}.device-options{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+ .device-options button{font-size:12px;text-align:center;padding:9px 3px;min-height:41px;border-radius:14px}
+ .device-options [data-device=all]{grid-column:1/-1;border:0;background:transparent;color:#cdb4fd;min-height:34px;padding:5px 0}
+ .device-options [data-device=all][aria-pressed=true]{background:#2d2048}
+ .platforms.single .card.is-selected{display:flex;flex-direction:column;border-radius:21px}
+ .single .card .content{padding:23px 23px 4px}
+ .single .card .content h2{font-size:28px;margin:6px 0}
+ .single .card .content>p:not(.meta,.status){font-size:14px}
+ .single .card .content .button{width:100%;font-size:14px;padding:12px 10px}
+ .single .card .art{order:2;min-height:0;height:230px;padding:16px}
+ .single .art.phone-art a{height:195px}
+ .single .card .art.windows-art img,.single .card .art.tv-art img{max-height:194px;width:auto}
+ .single .card .art.apple-art img{max-width:138px}
+ .single .card .art.apple-art img:first-child{left:calc(50% - 131px);top:12%}
+ .single .card .art.apple-art img:last-child{left:49%;top:26%}
+ .install{padding:23px;margin-top:22px}.install h2{font-size:26px}.guide-link{font-size:13px}
+}

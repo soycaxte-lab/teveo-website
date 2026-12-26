@@ -1,6 +1,50 @@
 /* TEVEO website translations. Catalog titles and channel names remain unchanged. */
 (()=>{
 const en={
+  "tu pantalla.":"your screen.",
+  "Descarga la app y sigue los tres pasos para conectar tu servicio.":"Download the app and follow three steps to connect your service.",
+  "Destacados": "Featured",
+  "TV en vivo · Películas · Series": "Live TV · Movies · Series",
+  "Tus canales, películas y series en una sola app para tu TV, móvil y PC.": "Your channels, movies and series in one app for your TV, phone and PC.",
+  "Tus canales.": "Your channels.",
+  "A tu manera.": "Your way.",
+  "Busca por país o por nombre y consulta los canales de cada lista.": "Browse each lineup by country or search for channels by name.",
+  "Explorar canales": "Explore channels",
+  "Otra historia.": "Another story.",
+  "A un toque.": "One tap away.",
+  "Explora las portadas y filtra por películas o series para elegir qué ver.": "Browse the posters and filter by movies or series to choose what to watch.",
+  "Ver el catálogo": "Browse the catalog",
+  "Cambiar destacado": "Change featured slide",
+  "La app": "The app",
+  "Dentro de TEVEO": "Inside TEVEO",
+  "Explora": "Explore",
+  "la app.": "the app.",
+  "Elegir vista": "Choose a view",
+  "Demo de TV": "TV demo",
+  "Móvil": "Mobile",
+  "Prueba el menú, cambia de canal o busca una película. La demo no reproduce video.": "Try the menu, switch channels or search for a movie. Video playback is disabled in the demo.",
+  "Elige una pantalla y toca la captura central para ampliarla.": "Choose a screen and tap the center screenshot to enlarge it.",
+  "Más de 9.000 señales en la lista en inglés. Busca por nombre o elige un país.": "Over 9,000 feeds in the English list. Search by name or choose a country.",
+  "Elige": "Choose",
+  "qué ver.": "what to watch.",
+  "Portadas anteriores": "Previous posters",
+  "Siguientes portadas": "Next posters",
+  "Portadas del catálogo": "Catalog posters",
+  "tu plan.": "your plan.",
+  "Consulta el precio y las condiciones por WhatsApp antes de contratar.": "Ask about pricing and terms on WhatsApp before subscribing.",
+  "SEMESTRAL": "SIX MONTHS",
+  "ANUAL": "YEARLY",
+  "MENSUAL": "MONTHLY",
+  "AYUDA": "HELP",
+  "Cerrar menú": "Close menu",
+  "Todos los dispositivos": "All devices",
+  "Ver otras descargas": "See other downloads",
+  "Descargas": "Downloads",
+  "Elige tu dispositivo": "Choose your device",
+  "Elige dónde instalar TEVEO.": "Choose where to install TEVEO.",
+  "Instalar en otro dispositivo": "Install on another device",
+  "Ver guía de instalación": "View setup guide"
+,
   "TV EN VIVO · PELÍCULAS · SERIES": "LIVE TV · MOVIES · SERIES",
   "Organiza tus canales, películas y series en una sola app. Elige dónde verlos.": "Organize your channels, movies and series in one app. Choose where to watch.",
   "Descargar TEVEO": "Download TEVEO",
@@ -411,7 +455,7 @@ if(window.top===window){
  select.onchange=()=>{try{if(select.value==='auto')localStorage.removeItem(key);else localStorage.setItem(key,select.value)}catch{}location.reload()};
  const badge=document.createElement('span');
  badge.textContent=language.toUpperCase();
- label.append(badge,select);host.append(label);
+ label.append(badge,select);(host.querySelector('.language-slot')||host).append(label);
  const style=document.createElement('style');style.textContent='.teveo-language{display:inline-flex;flex-shrink:0;margin-left:12px}.teveo-language select{font:inherit;font-size:12px;color:#f5f2ff;background:#171322;border:1px solid #bda4ed65;border-radius:9px;padding:9px 8px;max-width:112px;cursor:pointer}.teveo-language select:focus-visible{outline:2px solid #bda4ed;outline-offset:3px}@media(max-width:700px){.teveo-language{margin-left:5px}.teveo-language select{max-width:90px;padding:8px 4px;font-size:11px}.topbar{gap:8px}.topbar>.pill{display:none}}';style.textContent+='.teveo-language{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:58px;min-height:40px;font:600 13px system-ui;color:#ece5ff}.teveo-language span:after{content:"⌄";margin-left:6px;color:#c3a5ff}.teveo-language:focus-within{outline:2px solid #bda4ed;border-radius:9px}header .teveo-language select{position:absolute;inset:0;width:100%!important;height:100%;opacity:0;font-size:16px!important;max-width:none}';document.head.append(style);
  }
  window.addEventListener('storage',e=>{if(e.key===key)location.reload()});

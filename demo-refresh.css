@@ -5,3 +5,21 @@ main{max-width:1150px}section.hero{padding:10px 0 0}.hero h1{margin:12px auto 14
 @media(max-width:900px){.screen .tv-backdrop{object-position:99% center}.tv-hero:after{background:linear-gradient(0deg,#07101a 1%,#07101adc 24%,#07101a38 61%,transparent 90%)}}
 @media(max-width:530px){.tv-hero{min-height:330px}.tv-hero h3{line-height:1.11}.tv-station strong{font-size:18px;text-align:center}}
 
+
+.embedded main{margin:0;max-width:none;padding:0}
+.embedded .hero,.embedded .caption{display:none}
+.embedded .screen{border:0;border-radius:0;margin:0;box-shadow:none}
+.embedded .tv-app{scrollbar-width:thin;scrollbar-color:#695981 #090a12}
+.embedded .tv-nav{background:#0e0e18}
+.embedded .tv-nav button[aria-pressed=true],.embedded .tv-actions .tv-primary{background:#663ac4;border-color:#8755e5}
+@media(min-width:901px){.embedded .tv-app{height:670px}.embedded .tv-nav{min-height:670px}.embedded .tv-hero{min-height:405px}}
+
+@media(min-width:901px){
+ .embedded .tv-hero:after{background:linear-gradient(90deg,#07101aef 0%,#07101ac9 40%,#07101a95 51%,transparent 74%),linear-gradient(0deg,#07101a,transparent 52%)}
+ .embedded .screen .tv-backdrop{object-position:100% 40%}
+ .embedded .tv-hero{min-height:425px}
+ .embedded .tv-app{height:725px}
+ .embedded .tv-nav{min-height:725px}
+}
+@media(max-width:530px){.embedded .tv-app{height:602px}.embedded .tv-nav{min-height:602px}}
+.tv-nav-icon{display:grid;place-items:center}
