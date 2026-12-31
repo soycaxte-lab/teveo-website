@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 241,
-  "versionName": "0.20.36",
+  "versionCode": 242,
+  "versionName": "0.20.37",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.36/TEVEO-v0.20.36.apk",
-  "sha256": "5bf09cc2a6651302bd31a72bef1bb14d5d81a3f79144eb4ab8887110aa6cba38",
-  "sizeBytes": 4966244,
-  "releaseNotes": "Nuevo reproductor de películas y series. Durante la carga verás la imagen del título si está disponible y al pausar se mantiene la escena. Pulsa arriba para ir a la barra de progreso y OK para confirmar. Añadimos silencio, velocidad y ajuste de imagen.\n\nNew movie and series player. See the title artwork while loading when available and the current frame when paused. Press Up to seek and OK to confirm. Includes mute, playback speed and picture fit controls."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.37/TEVEO-v0.20.37.apk",
+  "sha256": "67cb70e207a7622936a6d3b2511b47f056cf8f8f07bda8975d16136b273a14af",
+  "sizeBytes": 4982641,
+  "releaseNotes": "TV en vivo estrena una vista previa grande, accesos por país y una fila de canales para navegar con el mando. Consulta qué están dando ahora y qué viene después cuando tu lista incluye guía. Pulsa OK sobre un canal para verlo a pantalla completa. Encuentra las demás categorías en Más.\n\nLive TV now features a larger preview, country shortcuts and a channel row for your remote. See what's on now and next when your playlist includes a guide. Press OK on a channel for full screen. Find other categories under More."
 }
