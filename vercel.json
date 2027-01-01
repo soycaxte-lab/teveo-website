@@ -78,6 +78,16 @@
       "source": "/movil/",
       "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.2.0/TEVEO-Movil-v1.2.0.apk",
       "permanent": false
+    },
+    {
+      "source": "/share",
+      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test1/TEVEO-Share-Prueba-1.apk",
+      "permanent": false
+    },
+    {
+      "source": "/share/",
+      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test1/TEVEO-Share-Prueba-1.apk",
+      "permanent": false
     }
   ],
   "rewrites": [
