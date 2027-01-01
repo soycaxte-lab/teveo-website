@@ -81,16 +81,20 @@
     },
     {
       "source": "/share",
-      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test6/TEVEO-Share-Prueba-6.apk",
+      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test7/TEVEO-Share-Prueba-7.apk",
       "permanent": false
     },
     {
       "source": "/share/",
-      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test6/TEVEO-Share-Prueba-6.apk",
+      "destination": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test7/TEVEO-Share-Prueba-7.apk",
       "permanent": false
     }
   ],
   "rewrites": [
+    {
+      "source": "/updates/android-share.json",
+      "destination": "/android-share.json"
+    },
     {
       "source": "/windows",
       "destination": "/api/windows-download"

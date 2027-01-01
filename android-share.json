@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "available": true,
+  "applicationId": "com.teveo.tv.webtortrial",
+  "versionCode": 248,
+  "versionName": "0.20.37-webtor-test7",
+  "minSdk": 23,
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/share-tv-test7/TEVEO-Share-Prueba-7.apk",
+  "sha256": "ba22bc7c4435a2ea0b2883b54c036c113bcadf3328eca1b8da600ebceb875884",
+  "sizeBytes": 3854772,
+  "releaseNotes": "Ahora puedes buscar actualizaciones desde el inicio de TEVEO Share. Al abrir la app verás un aviso si hay una versión nueva. Instala sobre Share 6 para conservar tus datos."
+}
