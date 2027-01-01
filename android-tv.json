@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 242,
-  "versionName": "0.20.37",
+  "versionCode": 243,
+  "versionName": "0.21.0",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.20.37/TEVEO-v0.20.37.apk",
-  "sha256": "67cb70e207a7622936a6d3b2511b47f056cf8f8f07bda8975d16136b273a14af",
-  "sizeBytes": 4982641,
-  "releaseNotes": "TV en vivo estrena una vista previa grande, accesos por país y una fila de canales para navegar con el mando. Consulta qué están dando ahora y qué viene después cuando tu lista incluye guía. Pulsa OK sobre un canal para verlo a pantalla completa. Encuentra las demás categorías en Más.\n\nLive TV now features a larger preview, country shortcuts and a channel row for your remote. See what's on now and next when your playlist includes a guide. Press OK on a channel for full screen. Find other categories under More."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.21.0/TEVEO-v0.21.0.apk",
+  "sha256": "aeb86db34ccafd69d1827b338921cd586bf28cdb364217223f9e6a9c84ea503d",
+  "sizeBytes": 6021973,
+  "releaseNotes": "TEVEO Share llega al menú lateral. Vincula tu PC para ver películas y series, o conecta Webtor y envía enlaces por QR. Reanuda tus vídeos desde Inicio y guarda los subtítulos por perfil. Puedes ocultar Share en Ajustes. Si ya usabas Share 7, vuelve a vincular tus equipos y tu cuenta. El historial anterior sigue en la app independiente."
 }
