@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.movil.stable",
-  "versionCode": 15,
-  "versionName": "1.1.13",
+  "versionCode": 16,
+  "versionName": "1.2.0",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.1.13/TEVEO-Movil-v1.1.13.apk",
-  "sha256": "5930ee508c7fdfb279b247ac656bc443d1a2d32ba2a1762d7e6f695f94a0edfe",
-  "sizeBytes": 11386778,
-  "releaseNotes": "Selector de idioma en Ajustes: Automático, Español y English. Interfaz y fichas TMDB en el idioma elegido."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-movil-v1.2.0/TEVEO-Movil-v1.2.0.apk",
+  "sha256": "30ca9398c3da076905de3e9a6f666e15632da551c06580d79c24616c681501e5",
+  "sizeBytes": 11435931,
+  "releaseNotes": "Nuevo Inicio con destacados panorámicos y logos, Continuar viendo en horizontal y Top 10 semanal. Descubre sugerencias para tu perfil en Para ti y Porque viste, y explora películas y series por plataforma cuando tu catálogo lo permita."
 }
