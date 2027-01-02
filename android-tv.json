@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 244,
-  "versionName": "0.21.1",
+  "versionCode": 245,
+  "versionName": "0.21.2",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.21.1/TEVEO-v0.21.1.apk",
-  "sha256": "d5b785c76a07e6c8bd47c0ab6529225a19f6ed1783674b2dde9956f628ea2852",
-  "sizeBytes": 6042446,
-  "releaseNotes": "Nuevo Inicio de TEVEO Share para Android TV. La S animada da paso al último vídeo con su progreso y a la fila Continuar viendo, que reúne Mi PC y Webtor por perfil. Accesos a Películas, Series, Mi PC, Webtor y envío desde el celular por QR. Agregados recientemente muestra los vídeos detectados en tu PC. Estado de conexión y reintentos automáticos al abrir Share. Conserva las vinculaciones, el progreso y los subtítulos guardados de la versión integrada."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.21.2/TEVEO-v0.21.2.apk",
+  "sha256": "56ed4c932f3b601f23027329282f41dec9038ca93300bbe88f341f0afee05470",
+  "sizeBytes": 6075214,
+  "releaseNotes": "TEVEO Share Cloud llega a Android TV. Entra en Share → Cloud y vincula tu servidor Jellyfin por HTTPS con un código desde el celular o con tu usuario y contraseña.\n\nExplora películas, series, temporadas y episodios con sus portadas. Reproduce archivos compatibles directamente desde el servidor y retoma tus vídeos en Continuar viendo de Cloud. La sesión queda cifrada en el televisor por perfil y puedes desvincularla.\n\nMi PC y Webtor siguen disponibles por separado."
 }
