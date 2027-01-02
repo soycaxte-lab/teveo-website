@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "available": true,
   "applicationId": "com.teveo.tv.v04",
-  "versionCode": 243,
-  "versionName": "0.21.0",
+  "versionCode": 244,
+  "versionName": "0.21.1",
   "minSdk": 23,
-  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.21.0/TEVEO-v0.21.0.apk",
-  "sha256": "aeb86db34ccafd69d1827b338921cd586bf28cdb364217223f9e6a9c84ea503d",
-  "sizeBytes": 6021973,
-  "releaseNotes": "TEVEO Share llega al menú lateral. Vincula tu PC para ver películas y series, o conecta Webtor y envía enlaces por QR. Reanuda tus vídeos desde Inicio y guarda los subtítulos por perfil. Puedes ocultar Share en Ajustes. Si ya usabas Share 7, vuelve a vincular tus equipos y tu cuenta. El historial anterior sigue en la app independiente."
+  "apkUrl": "https://github.com/soycaxte-lab/teveo-website/releases/download/teveo-v0.21.1/TEVEO-v0.21.1.apk",
+  "sha256": "d5b785c76a07e6c8bd47c0ab6529225a19f6ed1783674b2dde9956f628ea2852",
+  "sizeBytes": 6042446,
+  "releaseNotes": "Nuevo Inicio de TEVEO Share para Android TV. La S animada da paso al último vídeo con su progreso y a la fila Continuar viendo, que reúne Mi PC y Webtor por perfil. Accesos a Películas, Series, Mi PC, Webtor y envío desde el celular por QR. Agregados recientemente muestra los vídeos detectados en tu PC. Estado de conexión y reintentos automáticos al abrir Share. Conserva las vinculaciones, el progreso y los subtítulos guardados de la versión integrada."
 }
